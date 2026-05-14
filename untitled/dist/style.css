@@ -1,0 +1,99 @@
+/* 1. VARIABLES */
+:root {
+  --bg-gradient: linear-gradient(135deg, #81DB55 0%, #333399 100%);
+  --glass-bg: rgba(255, 255, 255, 0.1);
+  --glass-border: rgba(255, 255, 255, 0.2);
+  --text-color: #ffffff;
+  --card-hover: rgba(255, 255, 255, 0.2);
+}
+
+/* 2. RESET & BASE */
+•⁠  ⁠{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+  background: var(--bg-gradient);
+  background-attachment: fixed;
+  color: var(--text-color);
+  min-height: 100d  vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 2rem 1rem;
+}
+
+/* 3. HEADER */
+.profile-header {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+h1 {
+  font-size: 1.8rem;
+  margin-bottom: 0.5rem;
+}
+
+.bio {
+  font-size: 1rem;
+  opacity: 0.9;
+  max-width: 300px;
+}
+
+/* 4. MAIN (Los enlaces) */
+.links-container {
+  width: 100%;
+  max-width: 400px; /* Limita el ancho en pantallas grandes (UX) */
+}
+
+.links-list {
+  list-style: none; /* Quita los puntos de la lista */
+}
+
+.link-card {
+  display: block;
+  background: var(--glass-bg);
+  border: 1px solid var(--glass-border);
+  backdrop-filter: blur(10px); /* Efecto cristal desenfocado */
+  color: white;
+  text-decoration: none;
+  padding: 1.2rem;
+  margin-bottom: 1rem;
+  border-radius: 12px;
+  text-align: center;
+  font-weight: 600;
+  transition: all 0.3s ease; /* Para que la animación sea fluida */
+}
+
+/* 5. INTERACTIVIDAD (UX/UI) */
+.link-card:hover {
+  background: var(--card-hover);
+  transform: translateY(-3px); /* Pequeño salto al pasar el ratón */
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+}
+
+.link-card:active {
+  transform: scale(0.98); /* Feedback de "clic" */
+}
+
+/* 6. FOOTER */
+.profile-footer {
+  margin-top: auto; /* Empuja el footer al final */
+  padding-top: 2rem;
+  font-size: 0.8rem;
+  opacity: 0.7;
+}
+
+/* 7. RESPONSIVE (Media Queries) */
+@media (max-width: 480px) {
+  h1 {
+    font-size: 1.5rem;
+  }
+
+  .link-card {
+    padding: 1rem;
+  }
+}
